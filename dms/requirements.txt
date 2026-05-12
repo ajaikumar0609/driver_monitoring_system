@@ -1,0 +1,15 @@
+# DMS — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+mediapipe==0.10.9
+opencv-python
+ultralytics
+pynmea2
+pyserial
+pygame
+gTTS
+requests
+pillow
+osmnx
+pyttsx3
+# sqlite3 and tkinter are Python stdlib — no pip install needed
